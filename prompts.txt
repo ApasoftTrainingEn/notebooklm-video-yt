@@ -1,0 +1,41 @@
+Caso 1 REACT y clean code
+=========================
+
+Crea una lista de pasos para un desarrollador nuevo basado en estos documentos para configurar su entorno de trabajo
+
+Si mi código arroja el error X, ¿cuál es el protocolo de depuración sugerido en estos manuales?
+
+Creame una tabla con esos datos
+
+
+Caso 2- Computacion cuantica
+============================
+quiero aprender sobre computacion cuantica. Busca informacion sobre ella.
+extrae todos los términos complejos y cree un glosario con definiciones.
+Creame una tabla con esos datos
+
+Caso 3 almacenamiento en Azure
+==============================
+
+Presentacion
+============
+Explicame las distintas soluciones de almacenamiento de forma clara y sencilla. 
+
+audio
+=====
+explicame las caracteristicas del almacenamiento de tipo blob. Para que me serviria
+
+
+Informe
+========
+Somos una empresa que tienen mas de 1000000 documentos de información DE 200g. Tambient tenemos 1T de videos y audios de reuniones y presentaciones.  Los documentos solo consultamos los del ultimo semestre, unos 10.000. Los videos los usamos de forma esporádica. Y dime el posible precio mensual
+
+Explica cuales serian las mejores soluciones de almacenamiento en Azure
+
+Video
+======
+Teniendo en cuenta el informe que has generado, creame un video para que los directivos no informaticos de la empresa entiendan porque se van a usar unos tipos concretos de almacenamiento y su impacto económico.
+
+Gemnini
+=======
+Creame una tabla con los precios mensuales de el almacenamiento de tipo Blob de azure
